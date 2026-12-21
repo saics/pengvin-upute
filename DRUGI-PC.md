@@ -8,7 +8,7 @@ Cijeli prompt sa svim podacima je u [PROMPT.md](PROMPT.md). Zalijepi ga kao prvu
 
 ## Pristup repou s tog PC-a
 
-Repo je privatan. Claude tamo instalira GitHub CLI i pokrene prijavu. Kod koji se pojavi upišeš s mobitela na **github.com/login/device**, pod svojim računom. Kad sve završi, odjavi taj PC naredbom `gh auth logout`.
+Repo je javan, pa prijava na GitHub ne treba. Claude skine datoteke direktno s raw.githubusercontent.com/saics/pengvin-upute/main/.
 
 ## Što Claude prvo provjerava (ništa ne mijenja)
 
