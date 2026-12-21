@@ -14,7 +14,7 @@ Pomozi mi instalirati CachyOS uz Windows (dual boot) i na njemu PengVIn. To je L
 
 ## Materijali
 
-U mom privatnom GitHub repou `saics/pengvin-upute` je sve od prije:
+U javnom GitHub repou https://github.com/saics/pengvin-upute je sve od prije:
 
 - `README.md`: vodič korak po korak (USB, Calamares, particije, PengVIn). Pisan je za prvi PC.
 - `DRUGI-PC.md`: popis provjera za novi PC.
@@ -22,7 +22,7 @@ U mom privatnom GitHub repou `saics/pengvin-upute` je sve od prije:
 - `skripte/provjeri-usb.ps1`: čita snimku natrag s USB-a i uspoređuje hash.
 - `skripte/pengvin-setup.sh`: Linux dio. Instalira pakete i nađe igru na bilo kojem NTFS disku, pa je montira samo za čitanje u `/mnt/windows-c` (fstab, ntfs3, nofail). Zatim napiše config, pokrene Radicle, skine i izgradi PengVIn i instalira udev pravilo za DualSense. Nije testiran s `bash -n` nakon zadnje izmjene, pa ga na Linuxu prvo provjeri.
 
-Za pristup repou instaliraj službeni GitHub CLI: zadnji release s github.com/cli/cli, windows_amd64 zip, s provjerom checksums.txt i potpisa. Pokreni `gh auth login --web`. Kod ću upisati s mobitela na github.com/login/device. Kad završimo, napravi `gh auth logout`.
+Repo je javan, pa prijava na GitHub ne treba. Datoteke skini direktno, npr. `https://raw.githubusercontent.com/saics/pengvin-upute/main/skripte/pengvin-setup.sh`. Spremi ih u mapu `PengVIn-priprema` na disku koji vide i Windows i Linux.
 
 ## Što prvo provjeriti (samo čitanje)
 
